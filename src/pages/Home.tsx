@@ -16,15 +16,16 @@ const Home: React.FC = () => {
 
       {/* Commented out seasonal notices - can be uncommented as needed */}
 
-      {/* <div className="home-message flex flex-col items-center justify-center w-full max-w-2xl p-8 bg-white rounded-lg shadow-lg lg:ml-8 lg:mt-8">
+      <div className="home-message flex flex-col items-center justify-center w-full max-w-2xl p-8 bg-white rounded-lg shadow-lg lg:ml-8 lg:mt-8">
         <div className="main-header-message text-2xl font-bold mb-4">
-          Merry Christmas!
+          Merry Christmas Everyone!
         </div>
         <div className="message-content text-center text-lg">
-          Bowen Driving School is currently closed and will re-open on the 20th
-          of January 2026.
+          Bowen Driving School will be closed from 11th December 2026 until
+          early February 2027. A new lesson schedule will be available in
+          January. All the best, David.
         </div>
-      </div> */}
+      </div>
 
       {messageTitle && messageContent && (
         <div className="home-message2 w-full max-w-2xl p-8 bg-white rounded-lg shadow-lg">
